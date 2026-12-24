@@ -1,26 +1,20 @@
-# Proof Log
+# Proof log
 
-**Paid only counts as proof.** Builds, prospect lists, and pitches are live data — tracked here for honesty, never presented as results.
+Honest stats, updated as evidence lands. Proof is a paid client — not a build, list, or plan.
 
-## Current status (Dec 21, 2026)
+## Current status (2026-12-24)
 
-| Metric | Count |
-|---|---:|
-| Buyer sales | **$0** |
-| Paid clients | **0** |
-| Human prospect replies | **0** |
-| Cold pitches sent (digital sellers + Shorts Factory) | 90 |
-| Known bounces | 2 (excluded from follow-ups) |
-| Opt-outs honored | STOP = never contact again |
+- Buyer revenue: **$0**
+- Paid clients: **0**
+- First paid proof target: Growth Audit ($150), Growth Starter ($75), DIY Growth Toolkit ($47), Web3 Trust & Checkout Leak Audit ($297), or Shorts Factory ($297+)
 
-## Timeline
+## Milestones
 
-- **Dec 19, 2026** — Website published (free plan), Facebook Page posts live, Owner Leak Scanner built private (0 users, 0 sales). Affiliate stack disclosed on site; no affiliate earnings confirmed.
-- **Dec 20, 2026** — Script rebuilt: Observation → Cost → Sample → Permission, no price in message 1. 45 digital-seller pitches sent (44 delivered, 1 bounce). Shorts Factory created and priced at worth ($297/$750/$1,500-mo); batches 1–2 sent (30 pitches). GitHub repo created and connected. Gmail fake credit/loan cleanup: 350 archived.
-- **Dec 21, 2026** — Digital batch 4 sent 15/15 under standing approval (1 immediate bounce, excluded). Total pitches: 90. Replies: 0 human. Payments: $0. Daily autopilot: max one new batch of 15/day, replies/payments checked first.
+- 2026-12-20: Zapier connected; Gmail and Google Sheets authenticated and read-tested.
+- 2026-12-20: Biggest Growth Revenue Tracker created in Google Sheets.
+- 2026-12-20: This repository created and published.
+- 2026-12-21: Repository upgraded with offers index, Shorts Factory pages, pricing, process, and FAQ.
+- 2026-12-24: Stripe verified live; one-time and subscription payment links created (see `docs/checkout.md`). PayPal remains the preferred close rail.
+- 2026-12-24: Clockwork Calculator published; $0 sales recorded yet.
 
-## Rules
-
-- Update this log the same day money, a reply, or a bounce lands.
-- Never round up, never borrow testimonials, never present a build as proven.
-- First paid client gets logged here with amount and offer — that is the milestone everything else serves.
+Outreach is ongoing under standing guardrails: verified published business email, deduplicated, no price in message 1, never contact anyone who said STOP.
